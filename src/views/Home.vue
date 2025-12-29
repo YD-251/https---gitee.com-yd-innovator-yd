@@ -40,33 +40,33 @@
               <thead>
                 <tr style="background-color: #f5f7fa;">
                   <th style="padding: 12px; border: 1px solid #ebeef5; text-align: left;">月份</th>
-                  <th style="padding: 12px; border: 1px solid #ebeef5; text-align: left;">销量</th>
+                  <th style="padding: 12px; border: 1px solid #ebeef5; text-align: left;">千元</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <td style="padding: 12px; border: 1px solid #ebeef5;">1月</td>
-                  <td style="padding: 12px; border: 1px solid #ebeef5;">120</td>
+                  <td style="padding: 12px; border: 1px solid #ebeef5;">6</td>
                 </tr>
                 <tr>
                   <td style="padding: 12px; border: 1px solid #ebeef5;">3月</td>
-                  <td style="padding: 12px; border: 1px solid #ebeef5;">200</td>
+                  <td style="padding: 12px; border: 1px solid #ebeef5;">9</td>
                 </tr>
                 <tr>
                   <td style="padding: 12px; border: 1px solid #ebeef5;">5月</td>
-                  <td style="padding: 12px; border: 1px solid #ebeef5;">150</td>
+                  <td style="padding: 12px; border: 1px solid #ebeef5;">8</td>
                 </tr>
                 <tr>
                   <td style="padding: 12px; border: 1px solid #ebeef5;">7月</td>
-                  <td style="padding: 12px; border: 1px solid #ebeef5;">80</td>
+                  <td style="padding: 12px; border: 1px solid #ebeef5;">12</td>
                 </tr>
                 <tr>
                   <td style="padding: 12px; border: 1px solid #ebeef5;">9月</td>
-                  <td style="padding: 12px; border: 1px solid #ebeef5;">250</td>
+                  <td style="padding: 12px; border: 1px solid #ebeef5;">10</td>
                 </tr>
                 <tr>
                   <td style="padding: 12px; border: 1px solid #ebeef5;">11月</td>
-                  <td style="padding: 12px; border: 1px solid #ebeef5;">300</td>
+                  <td style="padding: 12px; border: 1px solid #ebeef5;">16</td>
                 </tr>
               </tbody>
             </table>
